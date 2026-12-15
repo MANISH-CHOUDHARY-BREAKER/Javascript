@@ -51,3 +51,30 @@ console.log(tinderUser);
 console.log(Object.keys(tinderUser)); //this will return an array of keys of the object
 console.log(Object.values(tinderUser));
 console.log(Object.entries(tinderUser));
+
+
+
+const course = {
+    coursename: "js in hindi",
+    price: "999",
+    courseInstructor: "manish"
+}
+
+// course.courseInstructor
+//Destructure the object 
+
+const {courseInstructor: instructor} = course
+
+console.log(instructor);
+
+
+// {
+//     "name" : "manish"
+// }
+
+
+[
+    {},
+    {},
+    {}
+]
